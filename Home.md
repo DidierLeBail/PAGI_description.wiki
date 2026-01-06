@@ -1,5 +1,5 @@
 Welcome to the PAGI_description wiki!
-[text](url)![alt](url)
+[text](https://github.com/DidierLeBail/PAGI_description/wiki/Test_page/)
 ## working hypotheses
 To understand this project, let me state the core hypotheses I rely on.
 (1) topping conventional benchmarks will not lead to AGI
