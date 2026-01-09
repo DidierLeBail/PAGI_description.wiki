@@ -40,9 +40,15 @@ Ethical considerations would then be easy to incorporate into their selection pr
 
 # High-level strategy
 <figure>
-  <img width="1617" height="907" alt="run" src="https://github.com/user-attachments/assets/07661169-8e34-44d3-8149-5d2e811fd5c2" />
+  <img width='50%' alt="run" src="https://github.com/user-attachments/assets/07661169-8e34-44d3-8149-5d2e811fd5c2" />
   <figcaption>
-    Test.
+    <b>
+      Test.
+    </b>
+    Two types of arrow can be seen, arrows that indicate a flow of information from one box to another and arrows that indicate the content of a box.
+    Once a population of agents and a world have been initialized, they are evolved along a run through cycles.
+    The state at cycle $n$ is obtained by applying iteratively a dynamic process $n$ times to the initial state.
+    Note that only the controllers (artificial brains) are evolved, the bodies of the agents being kept the same.
   </figcaption>
 </figure>
 
