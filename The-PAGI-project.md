@@ -38,6 +38,16 @@ Given that I am not interested in AGI alone, it seems best to consider not a sin
 This way, if their virtual world is close enough from ours, they may develop a subjective experience with references close to ours, facilitating their cooperation with us.
 Ethical considerations would then be easy to incorporate into their selection pressure.
 
+# High-level strategy
+<figure>
+  <img width="1617" height="907" alt="run" src="https://github.com/user-attachments/assets/07661169-8e34-44d3-8149-5d2e811fd5c2" />
+  <figcaption>
+    Test.
+  </figcaption>
+</figure>
+
+
+
 ## Embodied setting: the virtual world
 The precise training objective, trained model and training method should be tailored to the particular embodied setting we consider.
 Importantly, the virtual world I consider is deterministic, has a discrete time and is Turing-complete (meaning we could build a computer in it).
