@@ -1,0 +1,6 @@
+- goal (AGI) + context: current approaches to AGI, flaws
+- motivation for current approach (artificial life)
+- first description of the general strategy (framework)
+- then precise the choices (here not evolution is not open-ended, but in a future project it might be) for the PAGI project
+- describe the specific approach of the PAGI project, emphasizing it is only an instance of a more general framework
+- open on the next step: how to realize open-ended evolution?
