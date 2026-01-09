@@ -1,6 +1,6 @@
 # General introduction
 This webpage aims at succintly describing the work I realized in private during the year 2025.
-Note that I did not include any reference here, but I know them on demand.
+To save time, I did not include any reference nor preliminary results here, but I can provide for them on demand.
 
 # Goals & context
 Our long-term goal is not only to find an algorithm that emulates Artificial General Intelligence (AGI).
@@ -8,7 +8,7 @@ In addition, it should be able to communicate its intentions and thoughts, and t
 For safety and ethical reasons, it should also show an interest in cooperation, as well as having consideration for life forms.
 For practical reasons, it should be able to perform both theoretical and experimental research, as well as engineering in our world.
 
-Finding such an algorithm is usually considered as an optimization problem, and as such follows the same general structure:
+Finding such an algorithm is usually considered as an optimization problem, and as such follows the general structure:
 - defining a training objective
 - defining a class of models, among which a solution to the problem is searched for
 - defining a training method
