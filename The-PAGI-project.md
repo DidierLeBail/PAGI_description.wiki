@@ -28,28 +28,43 @@ Let us now notice, that most 2025 state of the art models show the same cases of
 A plethora of works can be invoked to support this, but this is not my role here.
 A more pragmatic view is, that after more than 1.5 trillion of dollars spent on the scaling hypothesis by the USA alone, state of the art models are as far from AGI as before.
 It must be then, that some of the choices mentioned above are misguided.
+(Note that many researchers do not make these choices, so my point here is that these choices are more popular than they should be.)
 
 That is why I started the PAGI project:
-to rethink a more sound approach to AGI, taking lesson of the past efforts.
-For the most part, this project belongs to the intersection between two branchs of AI, that have been vastly underrated with respect to deep learning:
-artificial life and neuroevolution.
-However, I draw also on work in deep learning.
+to rethink a more sound approach to AGI, taking lesson of the past efforts in deep learning, but also in artificial life and neuroevolution.
 
 # General framework & motivation
 Given that I am not interested in AGI alone, it seems best to consider not a single model, but a population of interacting embodied agents.
 This way, if their virtual world is close enough from ours, they may develop a subjective experience with references close to ours, facilitating their cooperation with us.
 Ethical considerations would then be easy to incorporate into their selection pressure.
 
+## Embodied setting: the virtual world
+The precise training objective, trained model and training method should be tailored to the particular embodied setting we consider.
+Importantly, the virtual world I consider is deterministic, has a discrete time and is Turing-complete (meaning we could build a computer in it).
+I designed and impemented this world at the beginning of the year 2025.
+See [this page](url) for more details about it.
+Each agent is controlled by a separate computing system.
+At each time step, it receives one integer-valued matrix and one string, and outputs
+
 ## Training objective
-Recall that usual training objectives are minimizing some cost function, or maximizing some reward function.
-Even though it is undeniable, that if a model can solve any problem, then it must be generally intelligent ; many alternatives to intelligence can yield a high performance on numerous problems.
+Recall that usual training objectives are the minimization of some cost function, or the maximization of some reward.
+Even though it is undeniable, that if a model can solve any problem, then it must be generally intelligent, many alternatives to intelligence can yield a high performance on numerous problems.
 In particular, AGI is not required to top most current benchmarks.
-This motivates to target AGI directly, instead of considering it as a property that should emerge from some high score.
+This motivates us to target AGI directly.
 However, we do not know any function, that we can evaluate in practice, whose minimizers are AGI models.
-This motivates the alternative considerations:
-1. even though we do not know what AGI is, we may know what are some of its prerequisites
-2. in a specific setting (e.g. a population of agents in a given virtual world), we may formalize such prerequisites as target distributions of some observables of the free behavior of these agents
-3. then the training objective is, that every observable of interest should follow the identified target distribution
+This motivates the question:\
+Given a specific setting (e.g. a population of agents in a given virtual world), what would be the observable consequences of AGI?
+Said otherwise, how should these agents behave if they were generally intelligent?
+
+We refer to such statistical properties as the prerequisites of AGI, as they should be shared by any population of AGI agents, in the chosen setting.
+We can then formalize such prerequisites as particular distributions for some observables sampled from the free behavior of these agents.
+Thus the training objective is, that every observable of interest should follow the identified target distribution.
+This procedure can be pictured as follows:
+1. define a generic property (for example, ``the more the agents knows, the faster it learns'')
+2. introduce, in the chosen setting (virtual world), a finite set of observables together with target distributions, such that:
+3. the property is satisfied iif every observable of the set follows its target distribution, when sampled from the free behavior of the studied agent
+
+Let us now detail the eight properties we have identified so far, and how we chose to probe them in our chosen setting.
 
 ## Trained model
 
