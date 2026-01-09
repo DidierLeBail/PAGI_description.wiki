@@ -26,7 +26,7 @@ people seem to believe, that (1) making progress on a specific benchmark, will l
 
 Let us now notice, that most 2025 state of the art models show the same cases of failure as the very first convolutional neural networks.
 A plethora of works can be invoked to support this, but this is not my role here.
-A more pragmatical observation is, that after more than 1.5 trillion of dollars spent on the scaling hypothesis by the USA alone, state of the art models are as far from AGI as before.
+A more pragmatic view is, that after more than 1.5 trillion of dollars spent on the scaling hypothesis by the USA alone, state of the art models are as far from AGI as before.
 It must be then, that some of the choices mentioned above are misguided.
 
 That is why I started the PAGI project:
